@@ -1,7 +1,7 @@
 package org.example.helper;
 
 public class StringHelper {
-    public static String reverseString(String str) {  // reverseString с большой S
+    public static String reverseString(String str) {
         if (str == null || str.isEmpty()) {
             return "";
         }

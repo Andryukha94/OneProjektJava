@@ -15,26 +15,26 @@ class StringHelperTest {
 
     @Test
     void testReverseString_OnlyLetters() {
-        assertEquals("fedcba", org.example.helper.StringHelper.reverseString("abcdef"));
+        assertEquals("fedcba", StringHelper.reverseString("abcdef"));
     }
 
     @Test
     void testReverseString_OnlySymbols() {
-        assertEquals("123@#$", org.example.helper.StringHelper.reverseString("123@#$"));
+        assertEquals("123@#$", StringHelper.reverseString("123@#$"));
     }
 
     @Test
     void testReverseString_EmptyString() {
-        assertEquals("", org.example.helper.StringHelper.reverseString(""));
+        assertEquals("", StringHelper.reverseString(""));
     }
 
     @Test
     void testReverseString_NullString() {
-        assertEquals("", org.example.helper.StringHelper.reverseString(null));
+        assertEquals("", StringHelper.reverseString(null));
     }
 
     @Test
     void testReverseString_MixedCharacters() {
-        assertEquals("c*b$a", org.example.helper.StringHelper.reverseString("a*b$c"));
+        assertEquals("c*b$a", StringHelper.reverseString("a*b$c"));
     }
 }
