@@ -9,7 +9,7 @@ class StringHelperTest {
     void testReverseString_NormalCase() {
         String input = "J@va the be$t1123";
         String expected = "t@eb eht av$J1123";
-        String actual = org.example.helper.StringHelper.reverseString(input);
+        String actual = StringHelper.reverseString(input);
         assertEquals(expected, actual);
     }
 
